@@ -12,7 +12,7 @@ Repository: `GSEVS-Demo-Configuration-Integree-1`
 
 First example of integrated configuration in a GSEVS application.
 
-**Status:** Demonstration, not for production. Source has not been published.
+**Status:** Demonstration, not for production.
 
 **Project credit:** ⋞Galactic-Shrine⋟.
 
